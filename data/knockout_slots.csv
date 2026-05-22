@@ -1,0 +1,33 @@
+slot_id,round,team1_source,team2_source,match_date,city
+R32_01,Round of 32,Winner Group A,Runner-up Group B,2026-07-04,Dallas
+R32_02,Round of 32,Winner Group C,Runner-up Group D,2026-07-04,Miami
+R32_03,Round of 32,Winner Group E,Runner-up Group F,2026-07-05,Los Angeles
+R32_04,Round of 32,Winner Group G,Runner-up Group H,2026-07-05,New York/NJ
+R32_05,Round of 32,Winner Group I,Runner-up Group J,2026-07-05,Seattle
+R32_06,Round of 32,Winner Group K,Runner-up Group L,2026-07-06,Philadelphia
+R32_07,Round of 32,Winner Group B,Runner-up Group A,2026-07-06,Houston
+R32_08,Round of 32,Winner Group D,Runner-up Group C,2026-07-06,Toronto
+R32_09,Round of 32,Winner Group F,Runner-up Group E,2026-07-07,San Francisco
+R32_10,Round of 32,Winner Group H,Runner-up Group G,2026-07-07,Guadalajara
+R32_11,Round of 32,Winner Group J,Runner-up Group I,2026-07-07,Atlanta
+R32_12,Round of 32,Winner Group L,Runner-up Group K,2026-07-08,Kansas City
+R32_13,Round of 32,Best 3rd Group A/B/C/D,Best 3rd Group E/F/G/H,2026-07-08,Mexico City
+R32_14,Round of 32,Best 3rd Group I/J/K/L,Best 3rd Group A/B/C,2026-07-08,Vancouver
+R32_15,Round of 32,Best 3rd Group D/E/F,Best 3rd Group G/H,2026-07-09,Dallas
+R32_16,Round of 32,Best 3rd Group J/K/L,3rd Place TBD,2026-07-09,Miami
+R16_01,Round of 16,Winner R32_01,Winner R32_02,2026-07-11,Dallas
+R16_02,Round of 16,Winner R32_03,Winner R32_04,2026-07-11,Los Angeles
+R16_03,Round of 16,Winner R32_05,Winner R32_06,2026-07-12,New York/NJ
+R16_04,Round of 16,Winner R32_07,Winner R32_08,2026-07-12,Houston
+R16_05,Round of 16,Winner R32_09,Winner R32_10,2026-07-13,San Francisco
+R16_06,Round of 16,Winner R32_11,Winner R32_12,2026-07-13,Atlanta
+R16_07,Round of 16,Winner R32_13,Winner R32_14,2026-07-14,Mexico City
+R16_08,Round of 16,Winner R32_15,Winner R32_16,2026-07-14,Miami
+QF_01,Quarterfinal,Winner R16_01,Winner R16_02,2026-07-17,Dallas
+QF_02,Quarterfinal,Winner R16_03,Winner R16_04,2026-07-18,Los Angeles
+QF_03,Quarterfinal,Winner R16_05,Winner R16_06,2026-07-18,New York/NJ
+QF_04,Quarterfinal,Winner R16_07,Winner R16_08,2026-07-19,Houston
+SF_01,Semifinal,Winner QF_01,Winner QF_02,2026-07-22,Dallas
+SF_02,Semifinal,Winner QF_03,Winner QF_04,2026-07-23,Los Angeles
+3P,Third Place,Loser SF_01,Loser SF_02,2026-07-26,New York/NJ
+FINAL,Final,Winner SF_01,Winner SF_02,2026-07-29,MetLife Stadium New York/NJ
