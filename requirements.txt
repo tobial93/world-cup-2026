@@ -1,0 +1,30 @@
+# Data handling
+pandas==2.2.2
+numpy==1.26.4
+
+# HTTP requests & scraping
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==5.2.1
+
+# Kaggle API
+kaggle==1.6.14
+
+# Machine learning
+scikit-learn==1.4.2
+xgboost==2.0.3
+scipy==1.13.0
+
+# Visualization
+matplotlib==3.8.4
+seaborn==0.13.2
+plotly==5.22.0
+
+# Dashboard
+streamlit==1.35.0
+
+# Utilities
+python-dotenv==1.0.1
+tqdm==4.66.4
+jupyter==1.0.0
+ipykernel==6.29.4
